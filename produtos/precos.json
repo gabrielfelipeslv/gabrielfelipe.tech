@@ -1,5 +1,5 @@
 {
- "atualizadoEm": "2026-12-16",
+ "atualizadoEm": "2026-12-22",
  "validade": "Valores enquanto durarem os estoques",
  "bateriaSeminovo": 85,
  "whatsapp": "5534992072178",
@@ -18,56 +18,6 @@
    ],
    "precoCor": {
     "Preto": 3795
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 4400,
-   "aPartir": false,
-   "cores": [
-    "Branco"
-   ],
-   "precoCor": {
-    "Branco": 4400
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 15",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 4179.99,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 4179.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 15",
-   "memoria": "256 GB",
-   "condicao": "cpo",
-   "preco": 4675,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 4675,
-    "Preto": 4675
    },
    "pronta": false
   },
@@ -106,24 +56,6 @@
   {
    "marca": "Apple",
    "categoria": "celular",
-   "modelo": "iPhone 17",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 6160,
-   "aPartir": false,
-   "cores": [
-    "Branco",
-    "Lavanda"
-   ],
-   "precoCor": {
-    "Branco": 6160,
-    "Lavanda": 6160
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
    "modelo": "iPhone 17 Pro",
    "memoria": "256 GB",
    "condicao": "lacrado",
@@ -140,42 +72,6 @@
   {
    "marca": "Apple",
    "categoria": "celular",
-   "modelo": "iPhone 17 Pro Max",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 9790,
-   "aPartir": false,
-   "cores": [
-    "Laranja"
-   ],
-   "precoCor": {
-    "Laranja": 9790
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 18 Pro",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 9185,
-   "aPartir": false,
-   "cores": [
-    "Bordô",
-    "Glacial",
-    "Preto"
-   ],
-   "precoCor": {
-    "Bordô": 9185,
-    "Glacial": 9185,
-    "Preto": 9185
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
    "modelo": "iPhone 18 Pro Max",
    "memoria": "2 TB",
    "condicao": "lacrado",
@@ -186,96 +82,6 @@
    ],
    "precoCor": {
     "Glacial": 18150
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone Duo",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 16819,
-   "aPartir": false,
-   "cores": [
-    "Branco"
-   ],
-   "precoCor": {
-    "Branco": 16819
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 17 Pro Max",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 8525,
-   "aPartir": false,
-   "cores": [
-    "Laranja"
-   ],
-   "precoCor": {
-    "Laranja": 8525
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 18 Pro Max",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 9757,
-   "aPartir": true,
-   "cores": [
-    "Preto",
-    "Glacial",
-    "Bordô"
-   ],
-   "precoCor": {
-    "Preto": 9757,
-    "Glacial": 9845,
-    "Bordô": 9889
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 18 Pro Max",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 11385,
-   "aPartir": true,
-   "cores": [
-    "Preto",
-    "Glacial",
-    "Bordô"
-   ],
-   "precoCor": {
-    "Preto": 11385,
-    "Glacial": 11429,
-    "Bordô": 11715
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 18 Pro Max",
-   "memoria": "1 TB",
-   "condicao": "lacrado",
-   "preco": 14839,
-   "aPartir": false,
-   "cores": [
-    "Bordô",
-    "Glacial"
-   ],
-   "precoCor": {
-    "Bordô": 14839,
-    "Glacial": 14839
    },
    "pronta": false
   },
@@ -425,24 +231,6 @@
    "marca": "Apple",
    "categoria": "celular",
    "modelo": "iPhone 13",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 2023.99,
-   "aPartir": false,
-   "cores": [
-    "Branco",
-    "Preto"
-   ],
-   "precoCor": {
-    "Branco": 2023.99,
-    "Preto": 2023.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 13",
    "memoria": "256 GB",
    "condicao": "seminovo",
    "preco": 2165.9,
@@ -502,30 +290,6 @@
    "marca": "Apple",
    "categoria": "celular",
    "modelo": "iPhone 14",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 2165.9,
-   "aPartir": false,
-   "cores": [
-    "Amarelo",
-    "Azul",
-    "Branco",
-    "Preto",
-    "Roxo"
-   ],
-   "precoCor": {
-    "Amarelo": 2165.9,
-    "Azul": 2165.9,
-    "Branco": 2165.9,
-    "Preto": 2165.9,
-    "Roxo": 2165.9
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14",
    "memoria": "256 GB",
    "condicao": "seminovo",
    "preco": 2308.9,
@@ -538,100 +302,6 @@
    },
    "pronta": false,
    "grade": "A+"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14 Plus",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 2606.99,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 2606.99,
-    "Preto": 2606.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14 Pro",
-   "memoria": "256 GB",
-   "condicao": "seminovo",
-   "preco": 3124,
-   "aPartir": true,
-   "cores": [
-    "Preto",
-    "Branco",
-    "Roxo"
-   ],
-   "precoCor": {
-    "Preto": 3124,
-    "Branco": 3321.99,
-    "Roxo": 3321.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14 Pro Max",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 3618.99,
-   "aPartir": false,
-   "cores": [
-    "Preto",
-    "Roxo"
-   ],
-   "precoCor": {
-    "Preto": 3618.99,
-    "Roxo": 3618.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14 Pro Max",
-   "memoria": "256 GB",
-   "condicao": "seminovo",
-   "preco": 3816.99,
-   "aPartir": false,
-   "cores": [
-    "Dourado",
-    "Preto",
-    "Roxo"
-   ],
-   "precoCor": {
-    "Dourado": 3816.99,
-    "Preto": 3816.99,
-    "Roxo": 3816.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14 Pro Max",
-   "memoria": "512 GB",
-   "condicao": "seminovo",
-   "preco": 3784,
-   "aPartir": false,
-   "cores": [
-    "Preto",
-    "Roxo"
-   ],
-   "precoCor": {
-    "Preto": 3784,
-    "Roxo": 3784
-   },
-   "pronta": false
   },
   {
    "marca": "Apple",
@@ -655,26 +325,6 @@
   {
    "marca": "Apple",
    "categoria": "celular",
-   "modelo": "iPhone 15",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 2805,
-   "aPartir": true,
-   "cores": [
-    "Rosa",
-    "Azul",
-    "Preto"
-   ],
-   "precoCor": {
-    "Rosa": 2805,
-    "Azul": 2913.9,
-    "Preto": 2913.9
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
    "modelo": "iPhone 15 Plus",
    "memoria": "128 GB",
    "condicao": "seminovo",
@@ -692,22 +342,693 @@
   {
    "marca": "Apple",
    "categoria": "celular",
+   "modelo": "iPhone 17 Pro Max",
+   "memoria": "1 TB",
+   "condicao": "seminovo",
+   "preco": 9117.9,
+   "aPartir": false,
+   "cores": [
+    "Silver"
+   ],
+   "precoCor": {
+    "Silver": 9117.9
+   },
+   "pronta": false,
+   "grade": "A+"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 18 Pro Max",
+   "memoria": "512 GB",
+   "condicao": "seminovo",
+   "preco": 10338.9,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 10338.9
+   },
+   "pronta": false,
+   "grade": "A+"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 12 Pro",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 2187.9,
+   "aPartir": false,
+   "cores": [
+    "Azul"
+   ],
+   "precoCor": {
+    "Azul": 2187.9
+   },
+   "pronta": false,
+   "grade": "A"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 12 Pro Max",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 2308.9,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Branco",
+    "Gold"
+   ],
+   "precoCor": {
+    "Azul": 2308.9,
+    "Branco": 2308.9,
+    "Gold": 2308.9
+   },
+   "pronta": false,
+   "grade": "A"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 13 Pro",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 2638.9,
+   "aPartir": false,
+   "cores": [
+    "Azul"
+   ],
+   "precoCor": {
+    "Azul": 2638.9
+   },
+   "pronta": false,
+   "grade": "A"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 13 Pro",
+   "memoria": "512 GB",
+   "condicao": "seminovo",
+   "preco": 2968.9,
+   "aPartir": false,
+   "cores": [
+    "Azul"
+   ],
+   "precoCor": {
+    "Azul": 2968.9
+   },
+   "pronta": false,
+   "grade": "A"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 17 Pro Max",
+   "memoria": "512 GB",
+   "condicao": "seminovo",
+   "preco": 8237.9,
+   "aPartir": false,
+   "cores": [
+    "Azul"
+   ],
+   "precoCor": {
+    "Azul": 8237.9
+   },
+   "pronta": false,
+   "grade": "A+"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 18 Pro Max",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 9458.9,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 9458.9
+   },
+   "pronta": false,
+   "grade": "A+"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi 15C",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1072.5,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Azul"
+   ],
+   "precoCor": {
+    "Preto": 1072.5,
+    "Azul": 1072.5
+   },
+   "pronta": false,
+   "ram": "4 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 15 Pro 5G",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 2442,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 2442
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 17 Pro 5G",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 2398,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 2398
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco C85",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1155,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Verde"
+   ],
+   "precoCor": {
+    "Preto": 1155,
+    "Verde": 1155
+   },
+   "pronta": false,
+   "ram": "6 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco M7",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1485,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Silver"
+   ],
+   "precoCor": {
+    "Preto": 1485,
+    "Silver": 1485
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco X8 Pro Max",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 3894,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 3894
+   },
+   "pronta": false,
+   "ram": "12 GB"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 15 Pro Max",
+   "memoria": "256 GB",
+   "condicao": "cpo",
+   "preco": 6149,
+   "aPartir": false,
+   "cores": [
+    "Silver",
+    "Natural"
+   ],
+   "precoCor": {
+    "Silver": 6149,
+    "Natural": 6149
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone Duo",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 18150,
+   "aPartir": false,
+   "cores": [
+    "Night Sky"
+   ],
+   "precoCor": {
+    "Night Sky": 18150
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi A7 Pro",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1034,
+   "aPartir": false,
+   "cores": [
+    "Azul"
+   ],
+   "precoCor": {
+    "Azul": 1034
+   },
+   "pronta": false,
+   "ram": "4 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco C95 Pro",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1606,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Preto",
+    "Roxo"
+   ],
+   "precoCor": {
+    "Azul": 1606,
+    "Preto": 1606,
+    "Roxo": 1606
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 15 Pro 5G",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 2244,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 2244
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco M8S",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1364,
+   "aPartir": false,
+   "cores": [
+    "Branco",
+    "Preto"
+   ],
+   "precoCor": {
+    "Branco": 1364,
+    "Preto": 1364
+   },
+   "pronta": false,
+   "ram": "6 GB"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 16 Pro",
+   "memoria": "512 GB",
+   "condicao": "seminovo",
+   "preco": 5445,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 5445
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "notebook",
+   "modelo": "MacBook M5 Pro 14",
+   "memoria": "1 TB",
+   "condicao": "lacrado",
+   "preco": 14520,
+   "aPartir": false,
+   "cores": [
+    "Silver",
+    "Space Black"
+   ],
+   "precoCor": {
+    "Silver": 14520,
+    "Space Black": 14520
+   },
+   "pronta": false,
+   "ram": "16 GB"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 16 Pro Max",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 7689,
+   "aPartir": false,
+   "cores": [
+    "Desert"
+   ],
+   "precoCor": {
+    "Desert": 7689
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 11 Pro",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 1320,
+   "aPartir": false,
+   "cores": [
+    "Grafite"
+   ],
+   "precoCor": {
+    "Grafite": 1320
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 12",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 1419,
+   "aPartir": false,
+   "cores": [
+    "Vermelho"
+   ],
+   "precoCor": {
+    "Vermelho": 1419
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 13",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 2034.99,
+   "aPartir": false,
+   "cores": [
+    "Branco"
+   ],
+   "precoCor": {
+    "Branco": 2034.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 13 mini",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 1540,
+   "aPartir": false,
+   "cores": [
+    "Rosa"
+   ],
+   "precoCor": {
+    "Rosa": 1540
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 13 Pro",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 3079.99,
+   "aPartir": false,
+   "cores": [
+    "Azul"
+   ],
+   "precoCor": {
+    "Azul": 3079.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 2166.99,
+   "aPartir": false,
+   "cores": [
+    "Amarelo",
+    "Lilás",
+    "Preto"
+   ],
+   "precoCor": {
+    "Amarelo": 2166.99,
+    "Lilás": 2166.99,
+    "Preto": 2166.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14 Plus",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 2606.99,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Preto"
+   ],
+   "precoCor": {
+    "Azul": 2606.99,
+    "Preto": 2606.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14 Pro",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 3123.99,
+   "aPartir": false,
+   "cores": [
+    "Branco",
+    "Dourado",
+    "Preto",
+    "Roxo"
+   ],
+   "precoCor": {
+    "Branco": 3123.99,
+    "Dourado": 3123.99,
+    "Preto": 3123.99,
+    "Roxo": 3123.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14 Pro",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 2968.9,
+   "aPartir": false,
+   "cores": [
+    "Dourado"
+   ],
+   "precoCor": {
+    "Dourado": 2968.9
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14 Pro",
+   "memoria": "512 GB",
+   "condicao": "seminovo",
+   "preco": 3300,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 3300
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14 Pro Max",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 3629.99,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 3629.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14 Pro Max",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 3794.99,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Roxo"
+   ],
+   "precoCor": {
+    "Preto": 3794.99,
+    "Roxo": 3794.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14 Pro Max",
+   "memoria": "512 GB",
+   "condicao": "seminovo",
+   "preco": 3795,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Roxo"
+   ],
+   "precoCor": {
+    "Preto": 3795,
+    "Roxo": 3795
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 15",
+   "memoria": "128 GB",
+   "condicao": "seminovo",
+   "preco": 2914.99,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Preto",
+    "Rosa"
+   ],
+   "precoCor": {
+    "Azul": 2914.99,
+    "Preto": 2914.99,
+    "Rosa": 2914.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
    "modelo": "iPhone 15 Pro",
    "memoria": "128 GB",
    "condicao": "seminovo",
-   "preco": 3905,
-   "aPartir": true,
+   "preco": 3959.99,
+   "aPartir": false,
    "cores": [
-    "Natural",
     "Azul",
     "Branco",
     "Preto"
    ],
    "precoCor": {
-    "Natural": 3905,
-    "Azul": 3948.99,
-    "Branco": 3948.99,
-    "Preto": 3948.99
+    "Azul": 3959.99,
+    "Branco": 3959.99,
+    "Preto": 3959.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 15 Pro",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 3793.9,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Branco",
+    "Natural",
+    "Preto"
+   ],
+   "precoCor": {
+    "Azul": 3793.9,
+    "Branco": 3793.9,
+    "Natural": 3793.9,
+    "Preto": 3793.9
    },
    "pronta": false
   },
@@ -717,7 +1038,7 @@
    "modelo": "iPhone 15 Pro Max",
    "memoria": "256 GB",
    "condicao": "seminovo",
-   "preco": 4343.9,
+   "preco": 4388.99,
    "aPartir": false,
    "cores": [
     "Azul",
@@ -726,10 +1047,10 @@
     "Preto"
    ],
    "precoCor": {
-    "Azul": 4343.9,
-    "Branco": 4343.9,
-    "Natural": 4343.9,
-    "Preto": 4343.9
+    "Azul": 4388.99,
+    "Branco": 4388.99,
+    "Natural": 4388.99,
+    "Preto": 4388.99
    },
    "pronta": false
   },
@@ -739,19 +1060,17 @@
    "modelo": "iPhone 15 Pro Max",
    "memoria": "512 GB",
    "condicao": "seminovo",
-   "preco": 4686,
-   "aPartir": true,
+   "preco": 4752,
+   "aPartir": false,
    "cores": [
     "Azul",
-    "Natural",
     "Branco",
     "Preto"
    ],
    "precoCor": {
-    "Azul": 4686,
-    "Natural": 4686,
-    "Branco": 4938.99,
-    "Preto": 4938.99
+    "Azul": 4752,
+    "Branco": 4752,
+    "Preto": 4752
    },
    "pronta": false
   },
@@ -764,14 +1083,12 @@
    "preco": 5005,
    "aPartir": false,
    "cores": [
-    "Azul",
-    "Natural",
-    "Preto"
+    "Branco",
+    "Natural"
    ],
    "precoCor": {
-    "Azul": 5005,
-    "Natural": 5005,
-    "Preto": 5005
+    "Branco": 5005,
+    "Natural": 5005
    },
    "pronta": false
   },
@@ -801,13 +1118,13 @@
    "modelo": "iPhone 16 Plus",
    "memoria": "128 GB",
    "condicao": "seminovo",
-   "preco": 3947.9,
+   "preco": 3958.9,
    "aPartir": false,
    "cores": [
     "Azul"
    ],
    "precoCor": {
-    "Azul": 3947.9
+    "Azul": 3958.9
    },
    "pronta": false
   },
@@ -855,19 +1172,63 @@
    "modelo": "iPhone 16 Pro Max",
    "memoria": "256 GB",
    "condicao": "seminovo",
-   "preco": 5346,
-   "aPartir": true,
+   "preco": 5609.99,
+   "aPartir": false,
    "cores": [
     "Branco",
-    "Natural",
-    "Preto",
-    "Desert"
+    "Natural"
    ],
    "precoCor": {
-    "Branco": 5346,
-    "Natural": 5346,
-    "Preto": 5346,
-    "Desert": 5566
+    "Branco": 5609.99,
+    "Natural": 5609.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 16 Pro Max",
+   "memoria": "512 GB",
+   "condicao": "seminovo",
+   "preco": 5751.9,
+   "aPartir": false,
+   "cores": [
+    "Natural"
+   ],
+   "precoCor": {
+    "Natural": 5751.9
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 17",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 5279.99,
+   "aPartir": false,
+   "cores": [
+    "Azul"
+   ],
+   "precoCor": {
+    "Azul": 5279.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 17 Pro",
+   "memoria": "256 GB",
+   "condicao": "seminovo",
+   "preco": 7423.9,
+   "aPartir": false,
+   "cores": [
+    "Laranja"
+   ],
+   "precoCor": {
+    "Laranja": 7423.9
    },
    "pronta": false
   },
@@ -892,627 +1253,6 @@
   {
    "marca": "Apple",
    "categoria": "celular",
-   "modelo": "iPhone 17 Pro Max",
-   "memoria": "1 TB",
-   "condicao": "seminovo",
-   "preco": 9117.9,
-   "aPartir": false,
-   "cores": [
-    "Silver"
-   ],
-   "precoCor": {
-    "Silver": 9117.9
-   },
-   "pronta": false,
-   "grade": "A+"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 18 Pro Max",
-   "memoria": "512 GB",
-   "condicao": "seminovo",
-   "preco": 10338.9,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 10338.9
-   },
-   "pronta": false,
-   "grade": "A+"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 12",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 1419,
-   "aPartir": false,
-   "cores": [
-    "Vermelho"
-   ],
-   "precoCor": {
-    "Vermelho": 1419
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 12 Pro",
-   "memoria": "256 GB",
-   "condicao": "seminovo",
-   "preco": 2187.9,
-   "aPartir": false,
-   "cores": [
-    "Azul"
-   ],
-   "precoCor": {
-    "Azul": 2187.9
-   },
-   "pronta": false,
-   "grade": "A"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 12 Pro Max",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 2308.9,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Branco",
-    "Gold"
-   ],
-   "precoCor": {
-    "Azul": 2308.9,
-    "Branco": 2308.9,
-    "Gold": 2308.9
-   },
-   "pronta": false,
-   "grade": "A"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 13 Pro",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 3068.99,
-   "aPartir": false,
-   "cores": [
-    "Azul"
-   ],
-   "precoCor": {
-    "Azul": 3068.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 13 Pro",
-   "memoria": "256 GB",
-   "condicao": "seminovo",
-   "preco": 2638.9,
-   "aPartir": false,
-   "cores": [
-    "Azul"
-   ],
-   "precoCor": {
-    "Azul": 2638.9
-   },
-   "pronta": false,
-   "grade": "A"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 13 Pro",
-   "memoria": "512 GB",
-   "condicao": "seminovo",
-   "preco": 2968.9,
-   "aPartir": false,
-   "cores": [
-    "Azul"
-   ],
-   "precoCor": {
-    "Azul": 2968.9
-   },
-   "pronta": false,
-   "grade": "A"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14 Pro",
-   "memoria": "128 GB",
-   "condicao": "seminovo",
-   "preco": 3123.99,
-   "aPartir": false,
-   "cores": [
-    "Branco",
-    "Dourado",
-    "Preto",
-    "Roxo"
-   ],
-   "precoCor": {
-    "Branco": 3123.99,
-    "Dourado": 3123.99,
-    "Preto": 3123.99,
-    "Roxo": 3123.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 14 Pro",
-   "memoria": "512 GB",
-   "condicao": "seminovo",
-   "preco": 3441.9,
-   "aPartir": false,
-   "cores": [
-    "Preto",
-    "Roxo"
-   ],
-   "precoCor": {
-    "Preto": 3441.9,
-    "Roxo": 3441.9
-   },
-   "pronta": false,
-   "grade": "A"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 15 Pro",
-   "memoria": "256 GB",
-   "condicao": "seminovo",
-   "preco": 3793.9,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Branco",
-    "Natural",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 3793.9,
-    "Branco": 3793.9,
-    "Natural": 3793.9,
-    "Preto": 3793.9
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 17 Pro",
-   "memoria": "256 GB",
-   "condicao": "seminovo",
-   "preco": 7368.9,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Laranja"
-   ],
-   "precoCor": {
-    "Azul": 7368.9,
-    "Laranja": 7368.9
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 17 Pro Max",
-   "memoria": "512 GB",
-   "condicao": "seminovo",
-   "preco": 8237.9,
-   "aPartir": false,
-   "cores": [
-    "Azul"
-   ],
-   "precoCor": {
-    "Azul": 8237.9
-   },
-   "pronta": false,
-   "grade": "A+"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 18 Pro Max",
-   "memoria": "256 GB",
-   "condicao": "seminovo",
-   "preco": 9458.9,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 9458.9
-   },
-   "pronta": false,
-   "grade": "A+"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco C71",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1001,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Dourado",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 1001,
-    "Dourado": 1001,
-    "Preto": 1001
-   },
-   "pronta": false,
-   "ram": "4 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco C81 Pro",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1221,
-   "aPartir": false,
-   "cores": [
-    "Dourado",
-    "Verde"
-   ],
-   "precoCor": {
-    "Dourado": 1221,
-    "Verde": 1221
-   },
-   "pronta": false,
-   "ram": "4 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi 15C",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1072.5,
-   "aPartir": false,
-   "cores": [
-    "Preto",
-    "Azul"
-   ],
-   "precoCor": {
-    "Preto": 1072.5,
-    "Azul": 1072.5
-   },
-   "pronta": false,
-   "ram": "4 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi 15C",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1188,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 1188
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi 17",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1259.5,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 1259.5,
-    "Preto": 1259.5
-   },
-   "pronta": false,
-   "ram": "4 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi 17",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1622.5,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 1622.5,
-    "Preto": 1622.5
-   },
-   "pronta": false,
-   "ram": "6 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi Note 15",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1694,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 1694
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi Note 17",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1716,
-   "aPartir": true,
-   "cores": [
-    "Azul",
-    "Preto",
-    "Roxo"
-   ],
-   "precoCor": {
-    "Azul": 1716,
-    "Preto": 1716,
-    "Roxo": 1738
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi Note 15 Pro 5G",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 2442,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 2442
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi Note 17 Pro 5G",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 2398,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 2398
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi Note 17 Pro Max",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 3168,
-   "aPartir": false,
-   "cores": [
-    "Preto",
-    "Branco"
-   ],
-   "precoCor": {
-    "Preto": 3168,
-    "Branco": 3168
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Redmi Note 15 Pro+",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 2948,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 2948
-   },
-   "pronta": false,
-   "ram": "12 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco C85",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1155,
-   "aPartir": false,
-   "cores": [
-    "Preto",
-    "Verde"
-   ],
-   "precoCor": {
-    "Preto": 1155,
-    "Verde": 1155
-   },
-   "pronta": false,
-   "ram": "6 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco C85",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1331,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 1331
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco M7",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1485,
-   "aPartir": false,
-   "cores": [
-    "Preto",
-    "Silver"
-   ],
-   "precoCor": {
-    "Preto": 1485,
-    "Silver": 1485
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco M8",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 1958,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 1958
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco X8",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 2255,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 2255
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco X8 Pro Max",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 3619,
-   "aPartir": true,
-   "cores": [
-    "Laranja",
-    "Preto",
-    "Azul"
-   ],
-   "precoCor": {
-    "Laranja": 3619,
-    "Preto": 3619,
-    "Azul": 3685
-   },
-   "pronta": false,
-   "ram": "12 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco X8 Pro Max",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 3894,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 3894
-   },
-   "pronta": false,
-   "ram": "12 GB"
-  },
-  {
-   "marca": "Realme",
-   "categoria": "celular",
-   "modelo": "Realme Note 80",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1116.5,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 1116.5,
-    "Preto": 1116.5
-   },
-   "pronta": false,
-   "ram": "4 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
    "modelo": "iPhone 13",
    "memoria": "128 GB",
    "condicao": "cpo",
@@ -1531,34 +1271,122 @@
   {
    "marca": "Apple",
    "categoria": "celular",
-   "modelo": "iPhone 15 Pro Max",
+   "modelo": "iPhone 13",
    "memoria": "256 GB",
-   "condicao": "cpo",
-   "preco": 6149,
+   "condicao": "lacrado",
+   "preco": 4015,
    "aPartir": false,
    "cores": [
-    "Silver",
-    "Natural"
+    "Preto"
    ],
    "precoCor": {
-    "Silver": 6149,
-    "Natural": 6149
+    "Preto": 4015
    },
    "pronta": false
   },
   {
    "marca": "Apple",
    "categoria": "celular",
-   "modelo": "iPhone Duo",
+   "modelo": "iPhone 13",
    "memoria": "512 GB",
    "condicao": "lacrado",
-   "preco": 18150,
+   "preco": 4147,
    "aPartir": false,
    "cores": [
-    "Night Sky"
+    "Preto"
    ],
    "precoCor": {
-    "Night Sky": 18150
+    "Preto": 4147
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 4345,
+   "aPartir": true,
+   "cores": [
+    "Preto",
+    "Branco"
+   ],
+   "precoCor": {
+    "Preto": 4345,
+    "Branco": 4389
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 4565,
+   "aPartir": false,
+   "cores": [
+    "Branco",
+    "Preto"
+   ],
+   "precoCor": {
+    "Branco": 4565,
+    "Preto": 4565
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 14 Pro",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 5115,
+   "aPartir": false,
+   "cores": [
+    "Branco",
+    "Preto",
+    "Roxo"
+   ],
+   "precoCor": {
+    "Branco": 5115,
+    "Preto": 5115,
+    "Roxo": 5115
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 15",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 4179.99,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 4179.99
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 15",
+   "memoria": "256 GB",
+   "condicao": "cpo",
+   "preco": 4675,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Preto"
+   ],
+   "precoCor": {
+    "Azul": 4675,
+    "Preto": 4675
    },
    "pronta": false
   },
@@ -1581,51 +1409,392 @@
   {
    "marca": "Apple",
    "categoria": "celular",
+   "modelo": "iPhone 17",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 6160,
+   "aPartir": false,
+   "cores": [
+    "Branco",
+    "Lavanda"
+   ],
+   "precoCor": {
+    "Branco": 6160,
+    "Lavanda": 6160
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone Air",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 6160,
+   "aPartir": false,
+   "cores": [
+    "Dourado"
+   ],
+   "precoCor": {
+    "Dourado": 6160
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 17 Pro Max",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 8525,
+   "aPartir": false,
+   "cores": [
+    "Laranja"
+   ],
+   "precoCor": {
+    "Laranja": 8525
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 17 Pro Max",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 9790,
+   "aPartir": false,
+   "cores": [
+    "Laranja"
+   ],
+   "precoCor": {
+    "Laranja": 9790
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 18 Pro",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 9240,
+   "aPartir": false,
+   "cores": [
+    "Bordô",
+    "Preto"
+   ],
+   "precoCor": {
+    "Bordô": 9240,
+    "Preto": 9240
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
    "modelo": "iPhone 18 Pro",
    "memoria": "512 GB",
    "condicao": "lacrado",
-   "preco": 10725,
+   "preco": 10890,
    "aPartir": false,
    "cores": [
     "Bordô"
    ],
    "precoCor": {
-    "Bordô": 10725
+    "Bordô": 10890
    },
    "pronta": false
   },
   {
-   "marca": "Xiaomi",
+   "marca": "Apple",
    "categoria": "celular",
-   "modelo": "Redmi A7 Pro",
-   "memoria": "64 GB",
+   "modelo": "iPhone 18 Pro",
+   "memoria": "1 TB",
    "condicao": "lacrado",
-   "preco": 935,
+   "preco": 13420,
+   "aPartir": false,
+   "cores": [
+    "Bordô",
+    "Glacial"
+   ],
+   "precoCor": {
+    "Bordô": 13420,
+    "Glacial": 13420
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 18 Pro Max",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 9845,
+   "aPartir": true,
+   "cores": [
+    "Bordô",
+    "Preto",
+    "Glacial"
+   ],
+   "precoCor": {
+    "Bordô": 9845,
+    "Preto": 9900,
+    "Glacial": 9955
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 18 Pro Max",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 11319,
+   "aPartir": true,
+   "cores": [
+    "Preto",
+    "Bordô"
+   ],
+   "precoCor": {
+    "Preto": 11319,
+    "Bordô": 11759
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone 18 Pro Max",
+   "memoria": "1 TB",
+   "condicao": "lacrado",
+   "preco": 14850,
+   "aPartir": false,
+   "cores": [
+    "Bordô",
+    "Glacial"
+   ],
+   "precoCor": {
+    "Bordô": 14850,
+    "Glacial": 14850
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "celular",
+   "modelo": "iPhone Duo",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 16225,
    "aPartir": false,
    "cores": [
     "Azul",
-    "Preto"
+    "Branco"
    ],
    "precoCor": {
-    "Azul": 935,
-    "Preto": 935
+    "Azul": 16225,
+    "Branco": 16225
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "fone",
+   "modelo": "AirPods 4",
+   "memoria": "Sem ANC",
+   "condicao": "lacrado",
+   "preco": 990,
+   "aPartir": false,
+   "cores": [
+    "Única"
+   ],
+   "precoCor": {
+    "Única": 990
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "fone",
+   "modelo": "AirPods 4",
+   "memoria": "Com ANC",
+   "condicao": "lacrado",
+   "preco": 1430,
+   "aPartir": false,
+   "cores": [
+    "Única"
+   ],
+   "precoCor": {
+    "Única": 1430
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "fone",
+   "modelo": "AirPods 5",
+   "memoria": "Padrão",
+   "condicao": "lacrado",
+   "preco": 1419,
+   "aPartir": false,
+   "cores": [
+    "Única"
+   ],
+   "precoCor": {
+    "Única": 1419
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "fone",
+   "modelo": "AirPods Pro 3",
+   "memoria": "Padrão",
+   "condicao": "lacrado",
+   "preco": 1925,
+   "aPartir": false,
+   "cores": [
+    "Única"
+   ],
+   "precoCor": {
+    "Única": 1925
+   },
+   "pronta": false
+  },
+  {
+   "marca": "Apple",
+   "categoria": "notebook",
+   "modelo": "MacBook Neo 13",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 5995,
+   "aPartir": false,
+   "cores": [
+    "Silver",
+    "Azul",
+    "Citrus"
+   ],
+   "precoCor": {
+    "Silver": 5995,
+    "Azul": 5995,
+    "Citrus": 5995
    },
    "pronta": false,
-   "ram": "4 GB"
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "notebook",
+   "modelo": "MacBook Neo 13",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 6545,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Silver"
+   ],
+   "precoCor": {
+    "Azul": 6545,
+    "Silver": 6545
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "notebook",
+   "modelo": "MacBook Air M5 13",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 8899,
+   "aPartir": false,
+   "cores": [
+    "Midnight",
+    "Starlight",
+    "Sky Blue",
+    "Silver"
+   ],
+   "precoCor": {
+    "Midnight": 8899,
+    "Starlight": 8899,
+    "Sky Blue": 8899,
+    "Silver": 8899
+   },
+   "pronta": false,
+   "ram": "16 GB"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "notebook",
+   "modelo": "MacBook Air M5 15",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 10725,
+   "aPartir": false,
+   "cores": [
+    "Silver"
+   ],
+   "precoCor": {
+    "Silver": 10725
+   },
+   "pronta": false,
+   "ram": "16 GB"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "notebook",
+   "modelo": "MacBook Air M5 13",
+   "memoria": "1 TB",
+   "condicao": "lacrado",
+   "preco": 11605,
+   "aPartir": false,
+   "cores": [
+    "Starlight",
+    "Midnight"
+   ],
+   "precoCor": {
+    "Starlight": 11605,
+    "Midnight": 11605
+   },
+   "pronta": false,
+   "ram": "16 GB"
+  },
+  {
+   "marca": "Apple",
+   "categoria": "notebook",
+   "modelo": "MacBook Pro M6 14",
+   "memoria": "1 TB",
+   "condicao": "lacrado",
+   "preco": 16115,
+   "aPartir": false,
+   "cores": [
+    "Space Black"
+   ],
+   "precoCor": {
+    "Space Black": 16115
+   },
+   "pronta": false,
+   "ram": "16 GB"
   },
   {
    "marca": "Xiaomi",
    "categoria": "celular",
-   "modelo": "Redmi A7 Pro",
+   "modelo": "Poco C71",
    "memoria": "128 GB",
    "condicao": "lacrado",
-   "preco": 1034,
-   "aPartir": false,
+   "preco": 979,
+   "aPartir": true,
    "cores": [
-    "Azul"
+    "Preto",
+    "Azul",
+    "Dourado"
    ],
    "precoCor": {
-    "Azul": 1034
+    "Preto": 979,
+    "Azul": 1012,
+    "Dourado": 1012
    },
    "pronta": false,
    "ram": "4 GB"
@@ -1636,15 +1805,17 @@
    "modelo": "Poco C81 Pro",
    "memoria": "128 GB",
    "condicao": "lacrado",
-   "preco": 1050.5,
+   "preco": 1045,
    "aPartir": false,
    "cores": [
     "Dourado",
-    "Preto"
+    "Preto",
+    "Verde"
    ],
    "precoCor": {
-    "Dourado": 1050.5,
-    "Preto": 1050.5
+    "Dourado": 1045,
+    "Preto": 1045,
+    "Verde": 1045
    },
    "pronta": false,
    "ram": "4 GB"
@@ -1652,37 +1823,37 @@
   {
    "marca": "Xiaomi",
    "categoria": "celular",
-   "modelo": "Poco C95 Pro",
+   "modelo": "Poco C81 Pro",
    "memoria": "256 GB",
    "condicao": "lacrado",
-   "preco": 1606,
+   "preco": 1221,
    "aPartir": false,
    "cores": [
-    "Azul",
+    "Dourado",
     "Preto",
-    "Roxo"
+    "Verde"
    ],
    "precoCor": {
-    "Azul": 1606,
-    "Preto": 1606,
-    "Roxo": 1606
+    "Dourado": 1221,
+    "Preto": 1221,
+    "Verde": 1221
    },
    "pronta": false,
-   "ram": "8 GB"
+   "ram": "4 GB"
   },
   {
    "marca": "Xiaomi",
    "categoria": "celular",
-   "modelo": "Redmi Note 15 Pro 5G",
+   "modelo": "Poco C85",
    "memoria": "256 GB",
    "condicao": "lacrado",
-   "preco": 2244,
+   "preco": 1331,
    "aPartir": false,
    "cores": [
     "Preto"
    ],
    "precoCor": {
-    "Preto": 2244
+    "Preto": 1331
    },
    "pronta": false,
    "ram": "8 GB"
@@ -1690,23 +1861,53 @@
   {
    "marca": "Xiaomi",
    "categoria": "celular",
-   "modelo": "Redmi Note 17",
-   "memoria": "128 GB",
+   "modelo": "Poco F9 Pro",
+   "memoria": "512 GB",
    "condicao": "lacrado",
-   "preco": 1419,
+   "preco": 5610,
    "aPartir": false,
    "cores": [
-    "Azul",
-    "Preto",
-    "Roxo"
+    "Preto"
    ],
    "precoCor": {
-    "Azul": 1419,
-    "Preto": 1419,
-    "Roxo": 1419
+    "Preto": 5610
    },
    "pronta": false,
-   "ram": "4 GB"
+   "ram": "12 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco F9 Ultra",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 6479,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 6479
+   },
+   "pronta": false,
+   "ram": "16 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco F9 Ultra",
+   "memoria": "1 TB",
+   "condicao": "lacrado",
+   "preco": 8360,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 8360
+   },
+   "pronta": false,
+   "ram": "16 GB"
   },
   {
    "marca": "Xiaomi",
@@ -1723,6 +1924,23 @@
    "precoCor": {
     "Silver": 1776.5,
     "Preto": 1776.5
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco M8",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 1969,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 1969
    },
    "pronta": false,
    "ram": "8 GB"
@@ -1766,25 +1984,6 @@
   {
    "marca": "Xiaomi",
    "categoria": "celular",
-   "modelo": "Poco M8S",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1364,
-   "aPartir": false,
-   "cores": [
-    "Branco",
-    "Preto"
-   ],
-   "precoCor": {
-    "Branco": 1364,
-    "Preto": 1364
-   },
-   "pronta": false,
-   "ram": "6 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
    "modelo": "Poco X7 Pro",
    "memoria": "512 GB",
    "condicao": "lacrado",
@@ -1802,352 +2001,19 @@
   {
    "marca": "Xiaomi",
    "categoria": "celular",
-   "modelo": "Poco X8 Pro",
-   "memoria": "512 GB",
+   "modelo": "Poco X8",
+   "memoria": "256 GB",
    "condicao": "lacrado",
-   "preco": 3322,
+   "preco": 2255,
    "aPartir": false,
    "cores": [
-    "Branco",
     "Preto"
    ],
    "precoCor": {
-    "Branco": 3322,
-    "Preto": 3322
-   },
-   "pronta": false,
-   "ram": "12 GB"
-  },
-  {
-   "marca": "Realme",
-   "categoria": "celular",
-   "modelo": "Realme Note 60X",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1006.5,
-   "aPartir": false,
-   "cores": [
-    "Preto",
-    "Verde"
-   ],
-   "precoCor": {
-    "Preto": 1006.5,
-    "Verde": 1006.5
-   },
-   "pronta": false,
-   "ram": "4 GB"
-  },
-  {
-   "marca": "Realme",
-   "categoria": "celular",
-   "modelo": "Realme Note 70",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1347.5,
-   "aPartir": true,
-   "cores": [
-    "Preto",
-    "Dourado"
-   ],
-   "precoCor": {
-    "Preto": 1347.5,
-    "Dourado": 1386
+    "Preto": 2255
    },
    "pronta": false,
    "ram": "8 GB"
-  },
-  {
-   "marca": "Realme",
-   "categoria": "celular",
-   "modelo": "Realme C71",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1298,
-   "aPartir": true,
-   "cores": [
-    "Preto",
-    "Verde"
-   ],
-   "precoCor": {
-    "Preto": 1298,
-    "Verde": 1342
-   },
-   "pronta": false,
-   "ram": "6 GB"
-  },
-  {
-   "marca": "Realme",
-   "categoria": "celular",
-   "modelo": "Realme C85",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1694,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 1694,
-    "Preto": 1694
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Realme",
-   "categoria": "celular",
-   "modelo": "Realme C85 Pro",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1749,
-   "aPartir": false,
-   "cores": [
-    "Roxo"
-   ],
-   "precoCor": {
-    "Roxo": 1749
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Hotwav",
-   "categoria": "celular",
-   "modelo": "Hotwav A17 Pro Max",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 1056,
-   "aPartir": false,
-   "cores": [
-    "Silver e laranja"
-   ],
-   "precoCor": {
-    "Silver e laranja": 1056
-   },
-   "pronta": false,
-   "ram": "4 GB"
-  },
-  {
-   "marca": "Hotwav",
-   "categoria": "celular",
-   "modelo": "Hotwav A18 Pro Max",
-   "memoria": "128 GB",
-   "condicao": "lacrado",
-   "preco": 1056,
-   "aPartir": false,
-   "cores": [
-    "Gray ) 03 pecas"
-   ],
-   "precoCor": {
-    "Gray ) 03 pecas": 1056
-   },
-   "pronta": false,
-   "ram": "6 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 16 Pro",
-   "memoria": "512 GB",
-   "condicao": "seminovo",
-   "preco": 5445,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 5445
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 16 Pro Max",
-   "memoria": "512 GB",
-   "condicao": "seminovo",
-   "preco": 5819,
-   "aPartir": false,
-   "cores": [
-    "Branco",
-    "Natural",
-    "Preto"
-   ],
-   "precoCor": {
-    "Branco": 5819,
-    "Natural": 5819,
-    "Preto": 5819
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "notebook",
-   "modelo": "MacBook Neo 13",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 5995,
-   "aPartir": false,
-   "cores": [
-    "Silver",
-    "Azul"
-   ],
-   "precoCor": {
-    "Silver": 5995,
-    "Azul": 5995
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "notebook",
-   "modelo": "MacBook Neo 13",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 6545,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Silver"
-   ],
-   "precoCor": {
-    "Azul": 6545,
-    "Silver": 6545
-   },
-   "pronta": false,
-   "ram": "8 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "notebook",
-   "modelo": "MacBook Air M5 13",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 8855,
-   "aPartir": false,
-   "cores": [
-    "Midnight",
-    "Starlight",
-    "Sky Blue",
-    "Silver"
-   ],
-   "precoCor": {
-    "Midnight": 8855,
-    "Starlight": 8855,
-    "Sky Blue": 8855,
-    "Silver": 8855
-   },
-   "pronta": false,
-   "ram": "16 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "notebook",
-   "modelo": "MacBook Air M5 15",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 10780,
-   "aPartir": false,
-   "cores": [
-    "Midnight",
-    "Silver"
-   ],
-   "precoCor": {
-    "Midnight": 10780,
-    "Silver": 10780
-   },
-   "pronta": false,
-   "ram": "16 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "notebook",
-   "modelo": "MacBook Air M5 13",
-   "memoria": "1 TB",
-   "condicao": "lacrado",
-   "preco": 11660,
-   "aPartir": false,
-   "cores": [
-    "Starlight"
-   ],
-   "precoCor": {
-    "Starlight": 11660
-   },
-   "pronta": false,
-   "ram": "16 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "notebook",
-   "modelo": "MacBook M5 Pro 14",
-   "memoria": "1 TB",
-   "condicao": "lacrado",
-   "preco": 14520,
-   "aPartir": false,
-   "cores": [
-    "Silver",
-    "Space Black"
-   ],
-   "precoCor": {
-    "Silver": 14520,
-    "Space Black": 14520
-   },
-   "pronta": false,
-   "ram": "16 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 17",
-   "memoria": "256 GB",
-   "condicao": "seminovo",
-   "preco": 5213.99,
-   "aPartir": false,
-   "cores": [
-    "Azul",
-    "Preto"
-   ],
-   "precoCor": {
-    "Azul": 5213.99,
-    "Preto": 5213.99
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco F9 Pro",
-   "memoria": "512 GB",
-   "condicao": "lacrado",
-   "preco": 5610,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 5610
-   },
-   "pronta": false,
-   "ram": "12 GB"
-  },
-  {
-   "marca": "Xiaomi",
-   "categoria": "celular",
-   "modelo": "Poco F9 Ultra",
-   "memoria": "1 TB",
-   "condicao": "lacrado",
-   "preco": 8360,
-   "aPartir": false,
-   "cores": [
-    "Preto"
-   ],
-   "precoCor": {
-    "Preto": 8360
-   },
-   "pronta": false,
-   "ram": "16 GB"
   },
   {
    "marca": "Xiaomi",
@@ -2155,18 +2021,54 @@
    "modelo": "Poco X8 Pro",
    "memoria": "256 GB",
    "condicao": "lacrado",
-   "preco": 3080,
+   "preco": 3047,
    "aPartir": false,
    "cores": [
-    "Branco",
-    "Preto"
+    "Branco"
    ],
    "precoCor": {
-    "Branco": 3080,
-    "Preto": 3080
+    "Branco": 3047
    },
    "pronta": false,
    "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco X8 Pro",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 3278,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Verde"
+   ],
+   "precoCor": {
+    "Preto": 3278,
+    "Verde": 3278
+   },
+   "pronta": false,
+   "ram": "12 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Poco X8 Pro Max",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 3652,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Laranja"
+   ],
+   "precoCor": {
+    "Preto": 3652,
+    "Laranja": 3652
+   },
+   "pronta": false,
+   "ram": "12 GB"
   },
   {
    "marca": "Xiaomi",
@@ -2205,10 +2107,46 @@
   {
    "marca": "Xiaomi",
    "categoria": "celular",
+   "modelo": "Redmi 15C",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1298,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 1298
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi 17",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1259.5,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Preto"
+   ],
+   "precoCor": {
+    "Azul": 1259.5,
+    "Preto": 1259.5
+   },
+   "pronta": false,
+   "ram": "4 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
    "modelo": "Redmi 17",
    "memoria": "256 GB",
    "condicao": "lacrado",
-   "preco": 1435.5,
+   "preco": 1430,
    "aPartir": false,
    "cores": [
     "Azul",
@@ -2216,9 +2154,47 @@
     "Verde"
    ],
    "precoCor": {
-    "Azul": 1435.5,
-    "Preto": 1435.5,
-    "Verde": 1435.5
+    "Azul": 1430,
+    "Preto": 1430,
+    "Verde": 1430
+   },
+   "pronta": false,
+   "ram": "4 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi 17",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1622.5,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Preto"
+   ],
+   "precoCor": {
+    "Azul": 1622.5,
+    "Preto": 1622.5
+   },
+   "pronta": false,
+   "ram": "6 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi A7 Pro",
+   "memoria": "64 GB",
+   "condicao": "lacrado",
+   "preco": 935,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Preto"
+   ],
+   "precoCor": {
+    "Azul": 935,
+    "Preto": 935
    },
    "pronta": false,
    "ram": "4 GB"
@@ -2229,18 +2205,88 @@
    "modelo": "Redmi Note 14S",
    "memoria": "256 GB",
    "condicao": "lacrado",
-   "preco": 1738,
-   "aPartir": false,
+   "preco": 1694,
+   "aPartir": true,
    "cores": [
-    "Azul",
-    "Preto"
+    "Preto",
+    "Azul"
    ],
    "precoCor": {
-    "Azul": 1738,
-    "Preto": 1738
+    "Preto": 1694,
+    "Azul": 1738
    },
    "pronta": false,
    "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 15",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1694,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 1694
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 15 Pro",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 2244,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 2244
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 15 Pro+",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 2948,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 2948
+   },
+   "pronta": false,
+   "ram": "12 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 17",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1419,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Roxo"
+   ],
+   "precoCor": {
+    "Preto": 1419,
+    "Roxo": 1419
+   },
+   "pronta": false,
+   "ram": "4 GB"
   },
   {
    "marca": "Xiaomi",
@@ -2264,6 +2310,86 @@
    "ram": "6 GB"
   },
   {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 17",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1716,
+   "aPartir": true,
+   "cores": [
+    "Azul",
+    "Preto",
+    "Roxo"
+   ],
+   "precoCor": {
+    "Azul": 1716,
+    "Preto": 1716,
+    "Roxo": 1738
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 17 Pro",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 2409,
+   "aPartir": false,
+   "cores": [
+    "Preto",
+    "Roxo"
+   ],
+   "precoCor": {
+    "Preto": 2409,
+    "Roxo": 2409
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Xiaomi",
+   "categoria": "celular",
+   "modelo": "Redmi Note 17 Pro Max",
+   "memoria": "512 GB",
+   "condicao": "lacrado",
+   "preco": 3272.5,
+   "aPartir": false,
+   "cores": [
+    "Branco",
+    "Preto",
+    "Verde"
+   ],
+   "precoCor": {
+    "Branco": 3272.5,
+    "Preto": 3272.5,
+    "Verde": 3272.5
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Realme",
+   "categoria": "celular",
+   "modelo": "Realme C71",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1298,
+   "aPartir": true,
+   "cores": [
+    "Preto",
+    "Verde"
+   ],
+   "precoCor": {
+    "Preto": 1298,
+    "Verde": 1342
+   },
+   "pronta": false,
+   "ram": "6 GB"
+  },
+  {
    "marca": "Realme",
    "categoria": "celular",
    "modelo": "Realme C75",
@@ -2272,12 +2398,10 @@
    "preco": 1529,
    "aPartir": false,
    "cores": [
-    "Dourado",
-    "Preto"
+    "Dourado"
    ],
    "precoCor": {
-    "Dourado": 1529,
-    "Preto": 1529
+    "Dourado": 1529
    },
    "pronta": false,
    "ram": "8 GB"
@@ -2291,15 +2415,138 @@
    "preco": 1529,
    "aPartir": false,
    "cores": [
-    "Azul",
-    "Rosa"
+    "Azul"
    ],
    "precoCor": {
-    "Azul": 1529,
-    "Rosa": 1529
+    "Azul": 1529
    },
    "pronta": false,
    "ram": "8 GB"
+  },
+  {
+   "marca": "Realme",
+   "categoria": "celular",
+   "modelo": "Realme C85",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1749,
+   "aPartir": false,
+   "cores": [
+    "Azul"
+   ],
+   "precoCor": {
+    "Azul": 1749
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Realme",
+   "categoria": "celular",
+   "modelo": "Realme C85 Pro",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1782,
+   "aPartir": false,
+   "cores": [
+    "Lilás"
+   ],
+   "precoCor": {
+    "Lilás": 1782
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Realme",
+   "categoria": "celular",
+   "modelo": "Realme Note 60X",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1006.5,
+   "aPartir": false,
+   "cores": [
+    "Preto"
+   ],
+   "precoCor": {
+    "Preto": 1006.5
+   },
+   "pronta": false,
+   "ram": "4 GB"
+  },
+  {
+   "marca": "Realme",
+   "categoria": "celular",
+   "modelo": "Realme Note 70",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1347.5,
+   "aPartir": true,
+   "cores": [
+    "Preto",
+    "Dourado"
+   ],
+   "precoCor": {
+    "Preto": 1347.5,
+    "Dourado": 1386
+   },
+   "pronta": false,
+   "ram": "8 GB"
+  },
+  {
+   "marca": "Realme",
+   "categoria": "celular",
+   "modelo": "Realme Note 80",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1116.5,
+   "aPartir": false,
+   "cores": [
+    "Azul",
+    "Preto"
+   ],
+   "precoCor": {
+    "Azul": 1116.5,
+    "Preto": 1116.5
+   },
+   "pronta": false,
+   "ram": "4 GB"
+  },
+  {
+   "marca": "Hotwav",
+   "categoria": "celular",
+   "modelo": "Hotwav A17 Pro Max",
+   "memoria": "256 GB",
+   "condicao": "lacrado",
+   "preco": 1056,
+   "aPartir": false,
+   "cores": [
+    "Silver",
+    "Laranja"
+   ],
+   "precoCor": {
+    "Silver": 1056,
+    "Laranja": 1056
+   },
+   "pronta": false,
+   "ram": "4 GB"
+  },
+  {
+   "marca": "Hotwav",
+   "categoria": "celular",
+   "modelo": "Hotwav A18 Pro Max",
+   "memoria": "128 GB",
+   "condicao": "lacrado",
+   "preco": 1056,
+   "aPartir": false,
+   "cores": [
+    "Cinza"
+   ],
+   "precoCor": {
+    "Cinza": 1056
+   },
+   "pronta": false,
+   "ram": "6 GB"
   },
   {
    "marca": "Hotwav",
@@ -2310,47 +2557,17 @@
    "preco": 1232,
    "aPartir": true,
    "cores": [
-    "Azul e orange",
+    "Azul",
+    "Laranja",
     "Bordô"
    ],
    "precoCor": {
-    "Azul e orange": 1232,
+    "Azul": 1232,
+    "Laranja": 1232,
     "Bordô": 1265
    },
    "pronta": false,
    "ram": "6 GB"
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone Air",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 6160,
-   "aPartir": false,
-   "cores": [
-    "Dourado"
-   ],
-   "precoCor": {
-    "Dourado": 6160
-   },
-   "pronta": false
-  },
-  {
-   "marca": "Apple",
-   "categoria": "celular",
-   "modelo": "iPhone 16 Pro Max",
-   "memoria": "256 GB",
-   "condicao": "lacrado",
-   "preco": 7689,
-   "aPartir": false,
-   "cores": [
-    "Desert"
-   ],
-   "precoCor": {
-    "Desert": 7689
-   },
-   "pronta": false
   }
  ]
 }
